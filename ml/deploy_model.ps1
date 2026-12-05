@@ -27,4 +27,4 @@ Copy-Item $Model $Target -Force
 Write-Host "Model di-deploy:" -ForegroundColor Green
 Write-Host "  dari : $Model"
 Write-Host "  ke   : $Target"
-Write-Host "`nRestart FastAPI agar model baru dimuat (stop_public_demo.bat lalu start_public_demo.bat)." -ForegroundColor Cyan
+Write-Host "`nRestart layanan FastAPI (uvicorn) agar model baru dimuat." -ForegroundColor Cyan

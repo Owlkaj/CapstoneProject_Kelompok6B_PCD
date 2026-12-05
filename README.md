@@ -189,8 +189,6 @@ casptone/sistem/
 │   ├── tests/Feature/                  # PHPUnit test suite (Feature & Unit)
 │   └── routes/web.php                  # Web & API routes Laravel
 │
-├── start_public_demo.bat               # Skrip one-click aktivasi demo publik via Cloudflare Tunnel
-├── stop_public_demo.bat                # Skrip terminasi seluruh service latar belakang
 ├── LAPORAN_ARSITEKTUR_DAN_SISTEM.md    # Laporan teknis detail arsitektur sistem
 ├── PERUBAHAN.md                        # Changelog implementasi fitur & mitigasi domain shift
 ├── RUNBOOK.md                          # Panduan operasional & pemeliharaan teknis
@@ -271,20 +269,6 @@ casptone/sistem/
    php artisan serve --port 8000
    ```
    *Akses Aplikasi*: Buka **`http://localhost:8000`** melalui browser Anda.
-
----
-
-### Langkah 3: Menjalankan Demo Publik (Opsional)
-
-Jika ingin membagikan demo ke perangkat seluler atau pengguna luar tanpa port-forwarding rumit:
-```cmd
-# Jalankan skrip batch di root folder:
-start_public_demo.bat
-```
-Skrip ini akan menyalakan FastAPI, Laravel, dan terowongan aman **Cloudflare Tunnel**, lalu menampilkan URL publik HTTPS di terminal. Untuk menghentikan semua layanan:
-```cmd
-stop_public_demo.bat
-```
 
 ---
 

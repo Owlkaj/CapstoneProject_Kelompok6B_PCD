@@ -153,13 +153,25 @@ ui.md
 LAPORAN_ARSITEKTUR_DAN_SISTEM.md
 *LAPORAN*.md
 
+# Capstone Report Documents & Revision Outputs
+output_revisi/
+modul_tomatcare/
+presentasi_tomatcare/
+*.pptx
+~$*.pptx
+Laporan Capstone 6B v2.5.docx
+Laporan Capstone*.docx
+Laporan_Capstone*.docx
+Laporan_Capstone*.pdf
+~$*.docx
+
 # Database hardening & SQL scripts
 supabase_security_hardening.sql
 *.sql
 
-# Binary executables & Tunnel tools
+# Binary executables & archives
 *.exe
-cloudflared*
+*.zip
 
 # IDE & OS Specific Files
 .DS_Store
