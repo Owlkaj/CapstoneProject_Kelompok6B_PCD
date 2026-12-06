@@ -165,6 +165,13 @@ Laporan_Capstone*.docx
 Laporan_Capstone*.pdf
 ~$*.docx
 
+# Automated Demo Video System & Outputs
+demo_video/
+sample_leaves/
+run_demo.ps1
+demo_tomatcare.mp4
+demo_tomatcare.srt
+
 # Database hardening & SQL scripts
 supabase_security_hardening.sql
 *.sql
